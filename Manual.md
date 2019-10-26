@@ -1,2 +1,2 @@
-For instructions download the file <Manual_HySI-SAT.pdf> 
-[ManualHySI-SAT](files/Manual_HySI-SAT.pdf)
+For instructions:
+[Manual](https://github.com/joostzwart/ThesisSARXSAT/blob/master/Manual_HySI-SAT.pdf)
