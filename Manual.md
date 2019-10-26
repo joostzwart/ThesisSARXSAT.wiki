@@ -1,1 +1,1 @@
-[Manual HySI-SAT](Manual HySI-SAT.pdf "Manual")
+[Manual HySI-SAT](files/Manual HySI-SAT.pdf "Manual")
